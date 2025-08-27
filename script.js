@@ -91,7 +91,7 @@ form.addEventListener('submit', async e => {
     if (newTask) renderTask(newTask);
     input.value = '';
     // Sincronizar con la base de datos en segundo plano
-    setTimeout(renderTasks, 1000);
+    setTimeout(renderTasks, 500);
   }
 });
 
