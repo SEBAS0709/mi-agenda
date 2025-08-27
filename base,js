@@ -1,0 +1,17 @@
+const url = 'https://mwwgscqtcywgftdqmnkt.supabase.co/rest/v1/mi-agenda?select=*';
+
+const header = {
+    apikey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im13d2dzY3F0Y3l3Z2Z0ZHFtbmt0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTYyMTc2NDUsImV4cCI6MjA3MTc5MzY0NX0.CVbk88af5RPuXjaZ5cCtgnNPepRzv6pwa8RoOFlmKDk',
+    authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im13d2dzY3F0Y3l3Z2Z0ZHFtbmt0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTYyMTc2NDUsImV4cCI6MjA3MTc5MzY0NX0.CVbk88af5RPuXjaZ5cCtgnNPepRzv6pwa8RoOFlmKDk'
+}
+
+fetch (url , {
+  method: 'GET',
+  headers: {
+    'Content-Type': 'application/json',
+    ...header
+  }
+})
+.then (response => response.json())
+.then (data => console.log(data))   
+.catch (error => console.error('Error:', error));
